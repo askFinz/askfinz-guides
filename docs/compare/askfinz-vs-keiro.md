@@ -1,6 +1,6 @@
 # Keiro alternative: askFinz vs Keiro
 
-A fair askFinz vs Keiro comparison — the closest competitor on price, matched call-for-call on what page text actually costs at each tier.
+A fair askFinz vs Keiro comparison — the closest competitor on price, matched call-for-call on what search with page text costs on each Keiro plan, including where Keiro is cheaper.
 
 **Canonical page:** [https://askfinz.com/compare/askfinz-vs-keiro](https://askfinz.com/compare/askfinz-vs-keiro)
 
@@ -8,11 +8,11 @@ A fair askFinz vs Keiro comparison — the closest competitor on price, matched 
 
 ### Keiro vs askFinz
 
-Keiro rates read directly from Keiro's own pricing page, verified 7 September 2026 — not from a third-party roundup. askFinz rates as published on pricing.
+Keiro rates are list prices read from Keiro's own pricing pages on 10 December 2026, not from a third-party roundup. Keiro's pricing page also shows lower prices with a promotional code; those are not used here.
 
 ### What Keiro is
 
-Keiro sells search access on a credit system across three plans. The cheapest action, ranked links with no page text, costs one credit.
+Keiro sells a web search API for developers who build their own applications. Calls are paid in credits from a monthly plan — Essential, Pro, Startup or Production, with custom Enterprise pricing above them — or from a one-off free allowance or credit packs, which pay a higher credit rate.
 
 ### What askFinz is
 
@@ -20,11 +20,11 @@ askFinz runs its own crawled web index, read continuously rather than fetched pe
 
 ### A note on the numbers, because they have been wrong before
 
-Keiro's pricing has already been misreported once: a widely shared roundup put its plans at "$5.99 / $14.99 / $24.99" with per-credit rates as low as $0.02.
+Keiro's pricing has been misreported more than once: a widely shared roundup put its plans at "$5.99 / $14.99 / $24.99" with per-credit rates as low as $0.02, and earlier versions of this page went stale too. Nothing here comes from that roundup.
 
 ### Comparing like with like
 
-This is the whole discipline of the page. A links-only call and a call that returns text are different products, and pricing one against the other flatters whichever side gets to keep its cheaper number.
+This is the whole discipline of the page. A call that returns snippets and a call that returns text are different products, and pricing one against the other flatters whichever side gets to keep its cheaper number.
 
 ### Questions people ask
 
@@ -34,19 +34,19 @@ The things people actually ask before choosing between Keiro and askFinz.
 
 ### Is Keiro cheaper than askFinz?
 
-On its links-only and lighter tiers, yes — $0.80 and roughly $0.08 per 1,000 as of 7 September 2026, and askFinz has nothing at those prices. On the tier that returns page text it depends on volume: Keiro runs $2.40–$7.20 per 1,000 against askFinz's $0.75–$3.50, so Keiro's best rate is below askFinz's standalone price and above its bundled one.
+It depends on the plan and the call. For search that returns page text, Keiro's Production plan is cheaper than askFinz: $0.66 per 1,000 billed monthly and $0.60 billed yearly, against askFinz's $0.75–$3.50. On Essential, Pro and Startup, Keiro's rate for the same call ($1.11–$4.00) is above askFinz's $1.00 with the extension or a paid plan. Keiro's lighter calls — scored passages from $0.20 per 1,000, snippets from $0.01 — are cheaper still, for a thinner result. All Keiro figures are derived from its list prices as of 10 December 2026.
 
-### Why compare Keiro's 3-credit tier and not its 1-credit one?
+### Why compare Keiro's Search + Content call and not its cheaper ones?
 
-Because askFinz always returns the passage. Setting a text-included rate against a text-excluded one is the comparison that makes both sides look better than they are, in opposite directions.
+Because askFinz always returns the passage. Setting a text-included rate against a snippets-only one is the comparison that makes both sides look better than they are, in opposite directions. Keiro's Search call, which returns scored passages, is shown alongside so the full picture is on the page.
 
 ### Does Keiro run its own index?
 
-Yes. Both sides of this comparison hold their own index, so ownership is not what separates them here — price and product shape are.
+Keiro's own pages do not settle it. One Keiro article says its Lite results come from Keiro's own index; its Deep search page says Deep uses no prebuilt index and reads the live web. We could not verify either claim.
 
 ### Where did the $5.99 / $14.99 / $24.99 figures come from?
 
-A third-party roundup that got them wrong. Keiro's own pricing page lists $30, $50 and $100, alongside a free plan. An earlier version of this page said $15, $25 and $50, which was correct when it was written and is a repricing behind now.
+A third-party roundup that got them wrong. Keiro's own pricing lists Essential at $29.99, Pro at $49.99, Startup at $99.99 and Production at $249 a month, alongside a free allowance and credit packs.
 
 ## Related
 

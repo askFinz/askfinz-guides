@@ -23,7 +23,7 @@ Short, structured summaries of every askFinz guide and comparison. Each one link
 - [Google Vertex AI Search alternative](docs/compare/askfinz-vs-google-vertex-ai-search.md): A fair askFinz vs Google Vertex AI Search comparison — enterprise search priced across three dimensions against a flat rate on an index askFinz holds.
 - [Grok alternative: askFinz vs Grok compared](docs/compare/askfinz-vs-grok.md): A fair askFinz vs Grok comparison — a fast conversational assistant close to X against a multi-model workspace with research, code and a filed record.
 - [Keenable alternative: askFinz vs Keenable](docs/compare/askfinz-vs-keenable.md)
-- [Keiro alternative: askFinz vs Keiro](docs/compare/askfinz-vs-keiro.md): A fair askFinz vs Keiro comparison — the closest competitor on price, matched call-for-call on what page text actually costs at each tier.
+- [Keiro alternative: askFinz vs Keiro](docs/compare/askfinz-vs-keiro.md): A fair askFinz vs Keiro comparison — the closest competitor on price, matched call-for-call on what search with page text costs on each Keiro plan, including where Keiro is cheaper.
 - [Linkup alternative: askFinz vs Linkup](docs/compare/askfinz-vs-linkup.md)
 - [Microsoft Copilot alternative: askFinz vs Microsoft Copilot](docs/compare/askfinz-vs-microsoft-copilot.md): A fair askFinz vs Microsoft Copilot comparison — AI inside Microsoft 365 and the Graph against a platform-agnostic multi-model workspace.
 - [Mistral web search alternative: askFinz vs Mistral web search](docs/compare/askfinz-vs-mistral-web-search.md): askFinz vs Mistral web search: web access metered inside a model at $30.00 per 1,000 calls, against an index askFinz holds and queries directly.
@@ -118,4 +118,4 @@ Short, structured summaries of every askFinz guide and comparison. Each one link
 
 Every file here is a structured summary generated from the matching page on askfinz.com, and links back to it. The website is the source of truth; if the two ever differ, trust the site.
 
-Generated 2026-12-10.
+Generated 2026-12-11.
